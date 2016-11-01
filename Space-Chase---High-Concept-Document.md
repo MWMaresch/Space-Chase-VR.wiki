@@ -10,9 +10,9 @@ Race against the evil hunters right under your fingertips as a Spirit Agent! Rea
 * Humorous and mystery story adventures in which you learn more about the world of Space Chase and its characters. 
 * The environment location “varies” accordingly to the plot, but the races commonly takes place in the city. Races have three characters: the warp gate – the goal, you – the player, and the enemies – the chasers. 
 * You will receive up to three stars at the end of the race depending on how the team performed. For each star obtained, you will receive 33% more Starpieces at the end of the race. 
-* As you earn Starpieces, you can use these to enhance your ride, and unlock power-ups for use in the next races. Player 
+* As you earn Starpieces, you can use these to enhance your ride, and unlock power-ups for use in the next races. 
 
-###Motivation 
+###Player Motivation 
 The player will control a vehicle – hover car in a futuristic city while being chased by an enemy or group of enemies. The goal is to reach a warp gate (which is always moving away from the player) as fast as possible. The player loses if they are caught by the enemy chasing them. Upon completion of the race, the player is rated and receives an amount of stars based on achieved criteria – these stars control the amount of Starpiece the player receives as a reward for winning the race. In turn, the Starpiece are a required component in the enhancement of their car or unlocking power-ups to use in the race.
 
 ###Genre 
