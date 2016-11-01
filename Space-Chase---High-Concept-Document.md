@@ -22,7 +22,7 @@ Samsung Gear VR, which is compatible with the Galaxy Note7, S7, S7 edge, Note5, 
 Racing players looking to immerse themselves in thrill of the race on Samsung Gear VR. 
 
 ###Content Rating 
-****Teen:​ “Infrequent/Mild Mature/Suggestive Themes, Infrequent/Mild Profanity or Crude Humor, Infrequent/Mild Cartoon or Fantasy Violence” to be stated on the Google Play Store.
+****Teen:****​ “Infrequent/Mild Mature/Suggestive Themes, Infrequent/Mild Profanity or Crude Humor, Infrequent/Mild Cartoon or Fantasy Violence” to be stated on the Google Play Store.
 
 ###Unique Selling Points 
 ● Comedic Dialogue during racing, either upon running through checkpoints or winning. 
