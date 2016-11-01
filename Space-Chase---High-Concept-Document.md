@@ -22,7 +22,7 @@ Samsung Gear VR, which is compatible with the Galaxy Note7, S7, S7 edge, Note5, 
 Racing players looking to immerse themselves in thrill of the race on Samsung Gear VR. 
 
 ###Content Rating 
-****Teen:****​ “Infrequent/Mild Mature/Suggestive Themes, Infrequent/Mild Profanity or Crude Humor, Infrequent/Mild Cartoon or Fantasy Violence” to be stated on the Google Play Store.
+***Teen:***​ “Infrequent/Mild Mature/Suggestive Themes, Infrequent/Mild Profanity or Crude Humor, Infrequent/Mild Cartoon or Fantasy Violence” to be stated on the Google Play Store.
 
 ###Unique Selling Points 
 ● Comedic Dialogue during racing, either upon running through checkpoints or winning. 
@@ -30,11 +30,11 @@ Racing players looking to immerse themselves in thrill of the race on Samsung Ge
 ● Selection process for battles 
 
 ###Design Goals 
-****Uncomplicated:​ With simple game controls and an understandable user interface, this will be an easy game to learn and play.
-****Strategic:​ You pilot your ship; you control where to go or what to bump during a race. How you bump obstacles may or may not damage your ship, ergo your health. Plan for the win, but strategize to achieve a glorious win. 
+***Uncomplicated***​ With simple game controls and an understandable user interface, this will be an easy game to learn and play.
+***Strategic:***​ You pilot your ship; you control where to go or what to bump during a race. How you bump obstacles may or may not damage your ship, ergo your health. Plan for the win, but strategize to achieve a glorious win. 
 Speed:​ It's a racing game! Rush through the obstacles and evade the chasers on your tail. Aim for the warp gate, and enjoy the rush. 
 
 ###Characters 
 Characters below belong to the overarching plot behind Space Chase: 
-****Player (You):​ You become a racer and go through seemingly many chases dealing with hunters. You are seemingly rewarded Starpieces at the completion of each races. The Starpieces that assist in the next few races may it be upgrading components for your car, or turn a bad race around with a well-place power-up.  
-****Hunters (Enemies):​ They are portrayed to have a cold and stern personality, acting much like a bounty hunter. They never think about the emotions and presence of the innocent bystanders that are hurt in the process of their hunt. They usually race brutally, hunting down the player before the player escapes through the warp gate.
+***Player (You):***​ You become a racer and go through seemingly many chases dealing with hunters. You are seemingly rewarded Starpieces at the completion of each races. The Starpieces that assist in the next few races may it be upgrading components for your car, or turn a bad race around with a well-place power-up.  
+***Hunters (Enemies):***​ They are portrayed to have a cold and stern personality, acting much like a bounty hunter. They never think about the emotions and presence of the innocent bystanders that are hurt in the process of their hunt. They usually race brutally, hunting down the player before the player escapes through the warp gate.
