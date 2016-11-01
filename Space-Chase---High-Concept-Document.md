@@ -1,6 +1,9 @@
-# Space Chase 
+# Space Chase
+
+***
+
 ## Kutoro Games
-### High Concept 
+### High Concept Document
 Race against the evil hunters right under your fingertips as a Spirit Agent! Reach the warp gate to seal your win. Twist up, down, left and right through the paths available to you. Rewarded with Starpieces as you cross the warp gate, enhance your ship and unlock power-ups to foil the hunters in their pursuit! But wait, there’s more! Immerse yourself in the the chase with gorgeous low polygon animated 3D models to make everything a tad intense! Choose your path and jump right to racing!  
 
 ###Features 
@@ -37,5 +40,6 @@ Speed:​ It's a racing game! Rush through the obstacles and evade the chasers o
 
 ###Characters 
 Characters below belong to the overarching plot behind Space Chase: 
-***Player (You):***​ You become a racer and go through seemingly many chases dealing with hunters. You are seemingly rewarded Starpieces at the completion of each races. The Starpieces that assist in the next few races may it be upgrading components for your car, or turn a bad race around with a well-place power-up.  
+***Player (You):***​ You become a racer and go through seemingly many chases dealing with hunters. You are seemingly rewarded Starpieces at the completion of each races. The Starpieces that assist in the next few races may it be upgrading components for your car, or turn a bad race around with a well-place power-up.
+
 ***Hunters (Enemies):***​ They are portrayed to have a cold and stern personality, acting much like a bounty hunter. They never think about the emotions and presence of the innocent bystanders that are hurt in the process of their hunt. They usually race brutally, hunting down the player before the player escapes through the warp gate.
