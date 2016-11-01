@@ -25,9 +25,9 @@ Racing players looking to immerse themselves in thrill of the race on Samsung Ge
 ***Teen:***​ “Infrequent/Mild Mature/Suggestive Themes, Infrequent/Mild Profanity or Crude Humor, Infrequent/Mild Cartoon or Fantasy Violence” to be stated on the Google Play Store.
 
 ###Unique Selling Points 
-● Comedic Dialogue during racing, either upon running through checkpoints or winning. 
-● Simplistic 3D model portrayals using low polygon art seen through the vehicles and environment. 
-● Selection process for battles 
+* Comedic Dialogue during racing, either upon running through checkpoints or winning. 
+* Simplistic 3D model portrayals using low polygon art seen through the vehicles and environment. 
+* Selection process for battles 
 
 ###Design Goals 
 ***Uncomplicated***​ With simple game controls and an understandable user interface, this will be an easy game to learn and play.
