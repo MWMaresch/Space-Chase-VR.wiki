@@ -31,6 +31,7 @@ Racing players looking to immerse themselves in thrill of the race on Samsung Ge
 
 ###Design Goals 
 ***Uncomplicated***​ With simple game controls and an understandable user interface, this will be an easy game to learn and play.
+
 ***Strategic:***​ You pilot your ship; you control where to go or what to bump during a race. How you bump obstacles may or may not damage your ship, ergo your health. Plan for the win, but strategize to achieve a glorious win. 
 Speed:​ It's a racing game! Rush through the obstacles and evade the chasers on your tail. Aim for the warp gate, and enjoy the rush. 
 
