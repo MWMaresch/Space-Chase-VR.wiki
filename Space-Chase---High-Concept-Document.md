@@ -39,7 +39,8 @@ Racing players looking to immerse themselves in thrill of the race on Samsung Ge
 Speed:​ It's a racing game! Rush through the obstacles and evade the chasers on your tail. Aim for the warp gate, and enjoy the rush. 
 
 ###Characters 
-Characters below belong to the overarching plot behind Space Chase: 
+Characters below belong to the overarching plot behind Space Chase:
+
 ***Player (You):***​ You become a racer and go through seemingly many chases dealing with hunters. You are seemingly rewarded Starpieces at the completion of each races. The Starpieces that assist in the next few races may it be upgrading components for your car, or turn a bad race around with a well-place power-up.
 
 ***Hunters (Enemies):***​ They are portrayed to have a cold and stern personality, acting much like a bounty hunter. They never think about the emotions and presence of the innocent bystanders that are hurt in the process of their hunt. They usually race brutally, hunting down the player before the player escapes through the warp gate.
