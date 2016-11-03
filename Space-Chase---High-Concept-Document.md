@@ -7,8 +7,8 @@
 Race against the evil hunters right under your fingertips as a Spirit Agent! Reach the warp gate to seal your win. Twist up, down, left and right through the paths available to you. Rewarded with Starpieces as you cross the warp gate, enhance your ship and unlock power-ups to foil the hunters in their pursuit! But wait, there’s more! Immerse yourself in the the chase with gorgeous low polygon animated 3D models to make everything a tad intense! Choose your path and jump right to racing!  
 
 ###Features 
-* Humorous and mystery story adventures in which you learn more about the world of Space Chase and its characters. 
-* The environment location “varies” accordingly to the plot, but the races commonly takes place in the city. Races have three characters: the warp gate – the goal, you – the player, and the enemies – the chasers. 
+* Player controlled vehicle
+* * The environment location “varies” accordingly to the plot, but the races commonly takes place in the city. Races have three characters: the warp gate – the goal, you – the player, and the enemies – the chasers. 
 * You will receive up to three stars at the end of the race depending on how the team performed. For each star obtained, you will receive 33% more Starpieces at the end of the race. 
 * As you earn Starpieces, you can use these to enhance your ride, and unlock power-ups for use in the next races. 
 
