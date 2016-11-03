@@ -8,9 +8,26 @@ Race against the evil hunters right under your fingertips as a Spirit Agent! Rea
 
 ###Features 
 * Player controlled vehicle
-* * The environment location “varies” accordingly to the plot, but the races commonly takes place in the city. Races have three characters: the warp gate – the goal, you – the player, and the enemies – the chasers. 
-* You will receive up to three stars at the end of the race depending on how the team performed. For each star obtained, you will receive 33% more Starpieces at the end of the race. 
-* As you earn Starpieces, you can use these to enhance your ride, and unlock power-ups for use in the next races. 
+ * Hovercraft, can move and turn in all directions
+ * Obviously can die after enough damage is taken
+ * Can shoot obstacles that are in the way (actually thinking about scrapping this tho)
+ * Looking around in VR serves to change the aiming crosshair
+* AI controlled bystanders
+ * Basically serves as obstacles to avoid, causing damage on contact
+ * They follow a set path in the slipstream as if they were traffic	
+* AI controlled enemies
+ * Chases the player
+ * Causes damage to the player on contact	
+* Slipstream
+ * Vehicles inside it move faster
+ * You won't be able to outrun the enemies if you're not moving fast enough with the slipstream
+ * Lots of twists and turns to keep things from getting stale
+ * Loops around as if it were a racetrack	
+* Warp gate
+ * Player wins when they come into contact with it, warping away from the enemies
+ * The warp gate itself is moving away along the slipstream, forcing the player to go fast to reach it	
+* City
+ * Exists only to provide buildings that the player can crash into if they leave the slipstream uncontrollably
 
 ###Player Motivation 
 The player will control a vehicle – hover car in a futuristic city while being chased by an enemy or group of enemies. The goal is to reach a warp gate (which is always moving away from the player) as fast as possible. The player loses if they are caught by the enemy chasing them. Upon completion of the race, the player is rated and receives an amount of stars based on achieved criteria – these stars control the amount of Starpiece the player receives as a reward for winning the race. In turn, the Starpiece are a required component in the enhancement of their car or unlocking power-ups to use in the race.
