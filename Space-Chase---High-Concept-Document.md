@@ -4,7 +4,7 @@
 
 ## Kutoro Games
 ### High Concept Document
-Race against the evil hunters right under your fingertips as a Spirit Agent! Reach the warp gate to seal your win. Twist and turn in all directions - up, down, left, and right. But wait, there’s more! Immerse yourself in the the chase with gorgeous low polygon animated 3D models to make everything a tad intense! Choose your path and jump right to racing!  
+Race against the evil hunters right under your fingertips as a Spirit Agent! Reach the warp gate to seal your win. There are no limitations to your control, as you can twist and turn in all directions - up, down, left, and right. But wait, there’s more! Immerse yourself in the the chase with gorgeous low polygon animated 3D models to make everything a tad intense! Choose your path and jump right to racing!  
 
 ###Features 
 * Player controlled vehicle
