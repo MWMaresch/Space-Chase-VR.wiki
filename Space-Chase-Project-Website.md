@@ -1,1 +1,1 @@
-[Space Chase - A VR Unity Capstone Game](http://spacechase.azurewebsites.net/)
+[Space Chase - A VR Unity Capstone Game Site](http://spacechase.azurewebsites.net/)
